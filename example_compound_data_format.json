@@ -1,0 +1,398 @@
+{
+    "0_PBTTT-C14": {
+        "index": 0,
+        "nickname": "PBTTT-C14",
+        "ref": "S1",
+        "IUPAC": "2,5-bis(5-methyl-3-tetradecylthiophen-2-yl)thieno[3,2-b]thiophene",
+        "smiles_input": "CC1=CC(CCCCCCCCCCCCCC)=C(C2=CC3=C(S2)C=C(C4=C(CCCCCCCCCCCCCC)C=C(C)S4)S3)S1",
+        "reference_caption": "The molecule has a complex aromatic structure with four thiophene rings.  The basic structure consists of a central thienothiophene core with two thiophene rings substituted at the 2 and 5 positions. These substituents are 5-methyl-3-tetradecylthiophen-2-yl groups, contributing significant hydrophobicity due to the long alkyl chains. Thiophene exhibits aromaticity, with its π-electrons delocalized over the entire ring, forming a stable conjugated system. The presence of the sulfur atom imparts a certain polarity to thiophene, affecting its solubility and reactivity. It can conjugate with other aromatic rings or heterocycles, forming polymers with excellent optoelectronic properties. The aromatic conjugated system grants thiophene excellent electron transport properties, a beneficial characteristic in organic electronic materials. The molecule is planar and rigid, enhancing conjugation and electronic properties.",
+        "ground_info": {
+            "The molecule has a complex aromatic structure with four thiophene rings.": {
+                "substructures": [
+                    {
+                        "extracted_str_name": "thiophene",
+                        "substructure_name": "thiophene",
+                        "substructure_isomeric_SMILES": "C1=CC=CS1",
+                        "context_sentence": "The molecule has a complex aromatic structure with four thiophene rings.",
+                        "grounding_atom_indices": [
+                            [
+                                1,
+                                2,
+                                3,
+                                18,
+                                47
+                            ],
+                            [
+                                19,
+                                20,
+                                21,
+                                22,
+                                23
+                            ],
+                            [
+                                21,
+                                22,
+                                24,
+                                25,
+                                46
+                            ],
+                            [
+                                26,
+                                27,
+                                42,
+                                43,
+                                45
+                            ]
+                        ],
+                        "grounding_img_path": "/home/nikki/data/molecule_data/OPV_polymer/grounding_info_basedOn_subStructureBank_picsfull/0_PBTTT-C14_thiophene_InSentence0.png",
+                        "instance_can_be_used": true,
+                        "grounding_has_evaluated": true,
+                        "str2CheName_has_evaluated": true,
+                        "chemName2SMILE_has_evaluated": true,
+                        "evaluation_comments": ""
+                    }
+                ],
+                "missing_grounding_strings": [],
+                "ground_is_completed": true
+            },
+            "The basic structure consists of a central thienothiophene core with two thiophene rings substituted at the 19 and 25 positions.": {
+                "substructures": [
+                    {
+                        "extracted_str_name": "thiophene",
+                        "substructure_name": "thiophene",
+                        "substructure_isomeric_SMILES": "C1=CC=CS1",
+                        "context_sentence": "The basic structure consists of a central thienothiophene core with two thiophene rings substituted at the 19 and 25 positions.",
+                        "grounding_atom_indices": [
+                            [
+                                1,
+                                2,
+                                3,
+                                18,
+                                47
+                            ],
+                            [
+                                26,
+                                27,
+                                42,
+                                43,
+                                45
+                            ]
+                        ],
+                        "grounding_img_path": "/home/nikki/data/molecule_data/OPV_polymer/grounding_info_basedOn_subStructureBank_picsfull/0_PBTTT-C14_thiophene_InSentence1.png",
+                        "instance_can_be_used": true,
+                        "grounding_has_evaluated": true,
+                        "str2CheName_has_evaluated": true,
+                        "chemName2SMILE_has_evaluated": true,
+                        "evaluation_comments": ""
+                    },
+                    {
+                        "extracted_str_name": "thienothiophene",
+                        "substructure_name": "thienothiophene",
+                        "substructure_isomeric_SMILES": "C12=CSC=C1SC=C2,C1=CSC2=C1SC=C2,C1C2=CSC=C2CS1",
+                        "context_sentence": "The basic structure consists of a central thienothiophene core with two thiophene rings substituted at the 19 and 25 positions.",
+                        "grounding_atom_indices": [
+                            [
+                                20,
+                                19,
+                                23,
+                                22,
+                                21,
+                                46,
+                                25,
+                                24
+                            ]
+                        ],
+                        "grounding_img_path": "/home/nikki/data/molecule_data/OPV_polymer/grounding_info_basedOn_subStructureBank_picsfull/0_PBTTT-C14_thienothiophene_InSentence1.png",
+                        "instance_can_be_used": true,
+                        "grounding_has_evaluated": true,
+                        "str2CheName_has_evaluated": true,
+                        "chemName2SMILE_has_evaluated": true,
+                        "evaluation_comments": ""
+                    }
+                ],
+                "missing_grounding_strings": [],
+                "ground_is_completed": true
+            },
+            "These substituents are 5-methyl-3-tetradecylthiophen-2-yl groups, contributing significant hydrophobicity due to the long alkyl chains.": {
+                "substructures": [
+                    {
+                        "extracted_str_name": "5-methyl-3-tetradecylthiophen-2-yl",
+                        "substructure_name": "5-methyl-3-tetradecylthiophen-2-yl",
+                        "substructure_isomeric_SMILES": "CC1=CC(CCCCCCCCCCCCCC)=CS1",
+                        "context_sentence": "These substituents are 5-methyl-3-tetradecylthiophen-2-yl groups, contributing significant hydrophobicity due to the long alkyl chains.",
+                        "grounding_atom_indices": [
+                            [
+                                0,
+                                1,
+                                2,
+                                3,
+                                4,
+                                5,
+                                6,
+                                7,
+                                8,
+                                9,
+                                10,
+                                11,
+                                12,
+                                13,
+                                14,
+                                15,
+                                16,
+                                17,
+                                18,
+                                47
+                            ],
+                            [
+                                44,
+                                43,
+                                42,
+                                27,
+                                28,
+                                29,
+                                30,
+                                31,
+                                32,
+                                33,
+                                34,
+                                35,
+                                36,
+                                37,
+                                38,
+                                39,
+                                40,
+                                41,
+                                26,
+                                45
+                            ]
+                        ],
+                        "grounding_img_path": "/home/nikki/data/molecule_data/OPV_polymer/grounding_info_basedOn_subStructureBank_picsfull/0_PBTTT-C14_5-methyl-3-tetradecylthiophen-2-yl_InSentence2.png",
+                        "instance_can_be_used": true,
+                        "grounding_has_evaluated": true,
+                        "str2CheName_has_evaluated": true,
+                        "chemName2SMILE_has_evaluated": true,
+                        "evaluation_comments": "No change."
+                    },
+                    {
+                        "extracted_str_name": "long alkyl chains",
+                        "substructure_name": "tetradecyl",
+                        "substructure_isomeric_SMILES": "CCCCCCCCCCCCCC",
+                        "context_sentence": "These substituents are 5-methyl-3-tetradecylthiophen-2-yl groups, contributing significant hydrophobicity due to the long alkyl chains.",
+                        "grounding_atom_indices": [
+                            [
+                                4,
+                                5,
+                                6,
+                                7,
+                                8,
+                                9,
+                                10,
+                                11,
+                                12,
+                                13,
+                                14,
+                                15,
+                                16,
+                                17
+                            ],
+                            [
+                                28,
+                                29,
+                                30,
+                                31,
+                                32,
+                                33,
+                                34,
+                                35,
+                                36,
+                                37,
+                                38,
+                                39,
+                                40,
+                                41
+                            ]
+                        ],
+                        "grounding_img_path": "/home/nikki/data/molecule_data/OPV_polymer/grounding_info_basedOn_subStructureBank_picsfull/0_PBTTT-C14_5-methyl-3-tetradecylthiophen-2-yl_InSentence2.png",
+                        "instance_can_be_used": true,
+                        "grounding_has_evaluated": true,
+                        "str2CheName_has_evaluated": true,
+                        "chemName2SMILE_has_evaluated": true,
+                        "evaluation_comments": "No change."
+                    }
+                ],
+                "missing_grounding_strings": [],
+                "ground_is_completed": true
+            },
+            "Thiophene exhibits aromaticity, with its π-electrons delocalized over the entire ring, forming a stable conjugated system.": {
+                "substructures": [
+                    {
+                        "extracted_str_name": "thiophene",
+                        "substructure_name": "thiophene",
+                        "substructure_isomeric_SMILES": "C1=CC=CS1",
+                        "context_sentence": "Thiophene exhibits aromaticity, with its π-electrons delocalized over the entire ring, forming a stable conjugated system.",
+                        "grounding_atom_indices": [
+                            [
+                                1,
+                                2,
+                                3,
+                                18,
+                                47
+                            ],
+                            [
+                                19,
+                                20,
+                                21,
+                                22,
+                                23
+                            ],
+                            [
+                                21,
+                                22,
+                                24,
+                                25,
+                                46
+                            ],
+                            [
+                                26,
+                                27,
+                                42,
+                                43,
+                                45
+                            ]
+                        ],
+                        "grounding_img_path": "/home/nikki/data/molecule_data/OPV_polymer/grounding_info_basedOn_subStructureBank_picsfull/0_PBTTT-C14_thiophene_InSentence3.png",
+                        "instance_can_be_used": true,
+                        "grounding_has_evaluated": true,
+                        "str2CheName_has_evaluated": true,
+                        "chemName2SMILE_has_evaluated": true,
+                        "evaluation_comments": ""
+                    }
+                ],
+                "missing_grounding_strings": [],
+                "ground_is_completed": true
+            },
+            "The presence of the sulfur atom imparts a certain polarity to thiophene, affecting its solubility and reactivity.": {
+                "substructures": [
+                    {
+                        "extracted_str_name": "sulfur",
+                        "substructure_name": "sulfur",
+                        "substructure_isomeric_SMILES": "[S]",
+                        "context_sentence": "The presence of the sulfur atom imparts a certain polarity to thiophene, affecting its solubility and reactivity.",
+                        "grounding_atom_indices": [
+                            [
+                                23
+                            ],
+                            [
+                                45
+                            ],
+                            [
+                                46
+                            ],
+                            [
+                                47
+                            ]
+                        ],
+                        "grounding_img_path": "/home/nikki/data/molecule_data/OPV_polymer/grounding_info_basedOn_subStructureBank_picsfull/0_PBTTT-C14_sulfur_InSentence4.png",
+                        "instance_can_be_used": true,
+                        "grounding_has_evaluated": true,
+                        "str2CheName_has_evaluated": true,
+                        "chemName2SMILE_has_evaluated": true,
+                        "evaluation_comments": ""
+                    },
+                    {
+                        "extracted_str_name": "thiophene",
+                        "substructure_name": "thiophene",
+                        "substructure_isomeric_SMILES": "C1=CC=CS1",
+                        "context_sentence": "The presence of the sulfur atom imparts a certain polarity to thiophene, affecting its solubility and reactivity.",
+                        "grounding_atom_indices": [
+                            [
+                                1,
+                                2,
+                                3,
+                                18,
+                                47
+                            ],
+                            [
+                                19,
+                                20,
+                                21,
+                                22,
+                                23
+                            ],
+                            [
+                                21,
+                                22,
+                                24,
+                                25,
+                                46
+                            ],
+                            [
+                                26,
+                                27,
+                                42,
+                                43,
+                                45
+                            ]
+                        ],
+                        "grounding_img_path": "/home/nikki/data/molecule_data/OPV_polymer/grounding_info_basedOn_subStructureBank_picsfull/0_PBTTT-C14_thiophene_InSentence3.png",
+                        "instance_can_be_used": true,
+                        "grounding_has_evaluated": true,
+                        "str2CheName_has_evaluated": true,
+                        "chemName2SMILE_has_evaluated": true,
+                        "evaluation_comments": ""
+                    }
+                ],
+                "missing_grounding_strings": [],
+                "ground_is_completed": true
+            },
+            "The aromatic conjugated system grants thiophene excellent electron transport properties, a beneficial characteristic in organic electronic materials.": {
+                "substructures": [
+                    {
+                        "extracted_str_name": "thiophene",
+                        "substructure_name": "thiophene",
+                        "substructure_isomeric_SMILES": "C1=CC=CS1",
+                        "context_sentence": "The aromatic conjugated system grants thiophene excellent electron transport properties, a beneficial characteristic in organic electronic materials.",
+                        "grounding_atom_indices": [
+                            [
+                                1,
+                                2,
+                                3,
+                                18,
+                                47
+                            ],
+                            [
+                                19,
+                                20,
+                                21,
+                                22,
+                                23
+                            ],
+                            [
+                                21,
+                                22,
+                                24,
+                                25,
+                                46
+                            ],
+                            [
+                                26,
+                                27,
+                                42,
+                                43,
+                                45
+                            ]
+                        ],
+                        "grounding_img_path": "/home/nikki/data/molecule_data/OPV_polymer/grounding_info_basedOn_subStructureBank_picsfull/0_PBTTT-C14_thiophene_InSentence6.png",
+                        "instance_can_be_used": true,
+                        "grounding_has_evaluated": true,
+                        "str2CheName_has_evaluated": true,
+                        "chemName2SMILE_has_evaluated": true,
+                        "evaluation_comments": ""
+                    }
+                ],
+                "missing_grounding_strings": [],
+                "ground_is_completed": true
+            }
+        }
+    }
+}
